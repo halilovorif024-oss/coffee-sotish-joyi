@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savatcha — Coffee Cup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+  <a class="skip-link" href="#main">Asosiy kontentga o'tish</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 14h21v9a10 10 0 0 1-10 10h-1A10 10 0 0 1 7 23v-9Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M28 16h3a5 5 0 0 1 0 10h-3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 36h27" stroke="currentColor" stroke-width="2"/></svg><span>Coffee<em>Cup</em></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menyuni ochish/yopish">
+      <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="main-nav" aria-label="Asosiy menyu">
+        <a href="index.html">Bosh sahifa</a><a href="menu.html">Menyu</a><a href="about.html">Biz haqimizda</a><a href="contact.html">Kontaktlar</a>
+        <a href="cart.html" class="cart-nav">Savatcha <span data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="inner-page">
+    <div class="container">
+      <p class="eyebrow">BUYURTMA</p>
+      <h1 class="page-title">Savatchangiz</h1>
+      <div class="cart-layout">
+        <div>
+          <div id="cartItems"></div>
+          <form id="orderForm" class="form-card" style="margin-top:24px">
+            <h2>Olib ketish ma'lumotlari</h2>
+            <p>Buyurtma faqat demo sifatida shu brauzerda qayd etiladi.</p>
+            <div class="field-row">
+              <label class="field"><span>Ismingiz</span><input type="text" id="orderName" placeholder="Ismingiz" required></label>
+              <label class="field"><span>Telefon</span><input type="tel" id="orderPhone" placeholder="+998 90 123 45 67" required></label>
+            </div>
+            <label class="field"><span>Izoh (ixtiyoriy)</span><textarea id="orderNote" rows="3" placeholder="Sut alternativi, shakar miqdori..."></textarea></label>
+            <button type="button" class="btn" id="checkoutBtn">Buyurtmani tasdiqlash →</button>
+            <div class="success-box" id="orderSuccess" hidden><strong>✓ Buyurtma qabul qilindi!</strong><p id="orderSuccessName"></p><p>Tayyor bo'lganda sizga xabar beramiz (demo).</p></div>
+          </form>
+        </div>
+        <aside class="summary-card">
+          <h2>Xulosa</h2>
+          <div class="summary-line"><span>Oraliq jami</span><strong id="cartSubtotal">0 so'm</strong></div>
+          <div class="summary-line"><span>Yetkazib berish</span><span>Olib ketish · Bepul</span></div>
+          <div class="summary-line total"><span>Jami</span><strong id="cartTotal">0 so'm</strong></div>
+          <a href="menu.html" class="btn btn-outline full">Yana mahsulot qo'shish</a>
+          <p class="demo-note">To'lov tizimi ulanmagan — bu portfolio namunasi.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="brand brand-footer"><span>Coffee<em>Cup</em></span></a><p>Yaxshi qahva, yaxshi suhbat va har kuni yangi boshlanish.</p></div>
+      <nav aria-label="Footer menyu"><a href="index.html">Bosh sahifa</a><a href="menu.html">Menyu</a><a href="contact.html">Kontaktlar</a></nav>
+      <div class="footer-social"><a href="about.html">Biz haqimizda</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Coffee Cup. Portfolio demo.</span><span>Savatcha</span></div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

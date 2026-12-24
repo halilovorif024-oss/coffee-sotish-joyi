@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontaktlar va bronlash — Coffee Cup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Asosiy kontentga o'tish</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 14h21v9a10 10 0 0 1-10 10h-1A10 10 0 0 1 7 23v-9Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M28 16h3a5 5 0 0 1 0 10h-3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 36h27" stroke="currentColor" stroke-width="2"/></svg><span>Coffee<em>Cup</em></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menyuni ochish/yopish">
+      <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="main-nav" aria-label="Asosiy menyu">
+        <a href="index.html">Bosh sahifa</a><a href="menu.html">Menyu</a><a href="about.html">Biz haqimizda</a><a href="contact.html">Kontaktlar</a>
+        <a href="cart.html" class="cart-nav">Savatcha <span data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="inner-page">
+    <div class="container">
+      <p class="eyebrow">KONTAKTLAR VA BRONLASH</p>
+      <h1 class="page-title">Keling, <em>ko'rishamiz</em></h1>
+      <p class="page-lead">Stol band qilish yoki savolingiz bo'lsa, bizga yozing yoki qo'ng'iroq qiling. Har kuni 08:00 dan 22:00 gacha ochiqmiz.</p>
+
+      <div class="contact-grid" style="margin-top:48px">
+        <div>
+          <div class="contact-items">
+            <div><span class="contact-icon">📍</span><div><strong>Manzil</strong><p>Amir Temur ko'chasi 42, Toshkent</p></div></div>
+            <div><span class="contact-icon">☎</span><div><strong>Telefon</strong><p>+998 71 200 44 18</p></div></div>
+            <div><span class="contact-icon">✉</span><div><strong>Email</strong><p>hello@coffeecup.uz</p></div></div>
+            <div><span class="contact-icon">◷</span><div><strong>Ish vaqti</strong><p>Dushanba – Yakshanba · 08:00 – 22:00</p></div></div>
+          </div>
+          <div class="map-card" style="margin-top:28px;min-height:240px" aria-label="Joylashuv sxemasi">
+            <div class="map-grid" aria-hidden="true"></div><div class="map-route route-a"></div><div class="map-route route-b"></div>
+            <div class="map-pin"><span>☕</span><strong>Coffee Cup</strong><small>Amir Temur 42</small></div>
+            <div class="map-caption">Toshkent · Markaziy tumani</div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Stol band qilish</h2>
+          <p>Ma'lumotlar faqat shu brauzerda saqlanadi (portfolio demo).</p>
+          <form id="bookingForm" novalidate>
+            <label class="field"><span>Ismingiz</span><input type="text" name="name" placeholder="Ismingiz" required></label>
+            <label class="field"><span>Telefon</span><input type="tel" name="phone" placeholder="+998 90 123 45 67" required></label>
+            <div class="field-row">
+              <label class="field"><span>Sana</span><input type="date" name="date" required></label>
+              <label class="field"><span>Vaqt</span><input type="time" name="time" required></label>
+            </div>
+            <label class="field"><span>Mehmonlar soni</span><select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+            <p class="form-error" id="bookingError" role="alert" hidden></p>
+            <button type="submit" class="btn full">Stolni band qilish →</button>
+          </form>
+          <div class="success-box" id="bookingSuccess" hidden><strong>✓ Tayyor!</strong><p id="bookingSuccessText"></p></div>
+        </div>
+      </div>
+
+      <section class="section" aria-labelledby="contact-faq">
+        <p class="eyebrow">SAVOLLAR</p>
+        <h2 id="contact-faq" class="section-title-sm">Ko'p so'raladigan <em>savollar</em></h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>O'z idishim bilan kelsam bo'ladimi?</summary><p>Ha, 10% chegirma qo'llaniladi va atrof-muhitga g'amxo'rlik qilamiz.</p></details>
+          <details class="faq-item"><summary>Vegetarian yoki sut alternativi bormi?</summary><p>Suli, bodom va soya suti har doim mavjud.</p></details>
+          <details class="faq-item"><summary>Bolalar uchun joy bormi?</summary><p>Ha, alohida burchak va bolalar menyusi mavjud.</p></details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="brand brand-footer"><span>Coffee<em>Cup</em></span></a><p>Yaxshi qahva, yaxshi suhbat va har kuni yangi boshlanish.</p></div>
+      <nav aria-label="Footer menyu"><a href="index.html">Bosh sahifa</a><a href="menu.html">Menyu</a><a href="about.html">Biz haqimizda</a></nav>
+      <div class="footer-social"><a href="cart.html">Savatcha</a><a href="mailto:hello@coffeecup.uz">hello@coffeecup.uz</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Coffee Cup. Portfolio demo.</span><span>Kontaktlar</span></div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

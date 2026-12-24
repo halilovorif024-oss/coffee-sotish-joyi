@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Cup — Zamonaviy qahvaxona</title>
+  <meta name="description" content="Coffee Cup — har kuni yangi qovurilgan arabica qahvasi, qo'lda tayyorlangan ichimliklar va tinch muhit.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Asosiy kontentga o'tish</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Coffee Cup bosh sahifa">
+        <svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M7 14h21v9a10 10 0 0 1-10 10h-1A10 10 0 0 1 7 23v-9Z" fill="currentColor" opacity=".14"/>
+          <path d="M7 14h21v9a10 10 0 0 1-10 10h-1A10 10 0 0 1 7 23v-9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M28 16h3a5 5 0 0 1 0 10h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <path d="M13 8c0 2 2 2 2 4M19 6c0 2 2 2 2 4M25 8c0 2 2 2 2 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M5 36h27" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Coffee<em>Cup</em></span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menyuni ochish/yopish">
+      <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="main-nav" aria-label="Asosiy menyu">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="menu.html">Menyu</a>
+        <a href="about.html">Biz haqimizda</a>
+        <a href="contact.html">Kontaktlar</a>
+        <a href="cart.html" class="cart-nav">Savatcha <span data-cart-count>0</span></a>
+        <a href="contact.html" class="btn btn-small">Stol band qilish</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="dot"></span> 2016-yildan beri · Toshkent</p>
+          <h1 id="hero-title">Har bir finjon — <em>kunning eng yaxshi lahzasi</em></h1>
+          <p class="lead">Biz donani tanlaymiz, uni o'zimiz qovuramiz va har bir qahvani qo'lda, sevgi bilan tayyorlaymiz. Tinch muhit, iliqlik va chin ta'm.</p>
+          <div class="hero-actions">
+            <a href="menu.html" class="btn">To'liq menyu <span aria-hidden="true">→</span></a>
+            <a href="about.html" class="link-arrow">Bizning hikoyamiz</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>100%</strong><span>Arabica donasi</span></div>
+            <div><strong>48 soat</strong><span>Qovurishdan keyin yangi</span></div>
+            <div><strong>4.9 ★</strong><span>Mehmonlar bahosi</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="cup-stage">
+            <div class="stage-ring ring-one"></div>
+            <div class="stage-ring ring-two"></div>
+            <svg class="latte-art" viewBox="0 0 420 420" role="img" aria-label="Ilon naqshli latte qahvasi">
+              <defs>
+                <radialGradient id="coffee" cx="42%" cy="38%" r="65%">
+                  <stop offset="0%" stop-color="#a56435"/><stop offset="65%" stop-color="#6d3b1e"/><stop offset="100%" stop-color="#452311"/>
+                </radialGradient>
+                <linearGradient id="cupBody" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#fffdf9"/><stop offset="100%" stop-color="#e6d8c6"/>
+                </linearGradient>
+              </defs>
+              <g class="steam" fill="none" stroke="#c88a4b" stroke-width="3" stroke-linecap="round">
+                <path d="M170 108c-10-14 10-22 0-36"/><path d="M210 96c-10-14 10-22 0-36"/><path d="M250 108c-10-14 10-22 0-36"/>
+              </g>
+              <ellipse cx="210" cy="352" rx="120" ry="18" fill="#2b1b12" opacity=".14"/>
+              <path d="M300 190h24a40 40 0 0 1 0 80h-26" fill="none" stroke="#e6d8c6" stroke-width="22" stroke-linecap="round"/>
+              <path d="M92 170h236l-20 128a46 46 0 0 1-45 37H157a46 46 0 0 1-45-37L92 170Z" fill="url(#cupBody)" stroke="#d3bfa8" stroke-width="2"/>
+              <ellipse cx="210" cy="170" rx="118" ry="42" fill="#f9f3ea" stroke="#d3bfa8" stroke-width="2"/>
+              <ellipse cx="210" cy="172" rx="102" ry="33" fill="url(#coffee)"/>
+              <path d="M210 148c-26-8-56 2-56 22 0 18 28 24 50 16 22-8 40-4 44 8 4 12-12 22-32 20-16-2-28-10-34-18" fill="none" stroke="#f5e6d0" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="210" cy="172" r="4" fill="#f5e6d0"/>
+            </svg>
+            <div class="badge-float badge-top"><span>☕</span> Bugun qovurilgan</div>
+            <div class="badge-float badge-bottom"><strong>4.9</strong><small>Google bahosi</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>ARABICA ✳ QO'LDA TAYYORLANADI ✳ HAR KUNI YANGI ✳ ESPRESSO ✳&nbsp;</span>
+        <span>ARABICA ✳ QO'LDA TAYYORLANADI ✳ HAR KUNI YANGI ✳ ESPRESSO ✳&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- POPULAR (JS) -->
+    <section class="section" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">01 — ENG SEVIMLILAR</p><h2 id="popular-title">Mehmonlar <em>tanlovi</em></h2></div>
+          <a href="menu.html" class="link-arrow">Barcha 16 ta mahsulot →</a>
+        </div>
+        <div class="menu-grid" id="popularGrid"></div>
+      </div>
+    </section>
+
+    <!-- ROAST PROCESS -->
+    <section class="section section-alt" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">02 — JARAYON</p><h2 id="process-title">Donadan <em>finjongacha</em></h2></div></div>
+        <div class="process-grid">
+          <article class="process-step"><span>01</span><h3>Tanlash</h3><p>Efiopiya, Kolumbiya va Keniyadan faqat yuqori sifatli arabica donalari.</p></article>
+          <article class="process-step"><span>02</span><h3>Qovurish</h3><p>Haftada ikki marta kichik partiyalarda, har bir partiya uchun alohida harorat rejimi.</p></article>
+          <article class="process-step"><span>03</span><h3>Maydalash</h3><p>Buyurtma berilgan usulga qarab: espresso, filter yoki cold brew uchun alohida.</p></article>
+          <article class="process-step"><span>04</span><h3>Tayyorlash</h3><p>Barista qo'lda ekstraksiya qiladi va har bir finjonga latte-art bilan yakun yasaydi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS (JS) -->
+    <section class="section" aria-labelledby="reviews-title">
+      <div class="container reviews-layout">
+        <div><p class="eyebrow">03 — MEHMONLAR FIKRI</p><h2 id="reviews-title">Iliq so'zlar <em>ilhom</em> beradi</h2></div>
+        <div class="review-card" id="reviewBox" aria-live="polite"></div>
+        <div class="review-controls">
+          <button type="button" id="reviewPrev" aria-label="Oldingi sharh">‹</button>
+          <button type="button" id="reviewNext" aria-label="Keyingi sharh">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div><p class="eyebrow">04 — SAVOLLAR</p><h2 id="faq-title">Ko'p so'raladigan <em>savollar</em></h2></div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>Qahva donalari qayerdan keladi?</summary><p>Efiopiya, Kolumbiya va Keniyadagi fermer xo'jaliklaridan to'g'ridan-to'g'ri olib kelamiz.</p></details>
+          <details class="faq-item"><summary>O'zim bilan shishaga qahva olsam bo'ladimi?</summary><p>Ha, har qanday ichimlikni o'zingizning idishingizga 10% chegirma bilan quyib beramiz.</p></details>
+          <details class="faq-item"><summary>Stolni oldindan band qilish kerakmi?</summary><p>Dam olish kunlari tavsiya etiladi. <a href="contact.html">Kontakt sahifasi</a> orqali bron qilishingiz mumkin.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBSCRIBE -->
+    <section class="subscribe-band">
+      <div class="container subscribe-inner">
+        <div><p class="eyebrow">YANGILIKLAR</p><h2>Yangi partiyalar va retseptlar haqida birinchi bo'lib biling</h2></div>
+        <form id="subscribeForm" class="subscribe-form"><input type="email" id="subscribeEmail" placeholder="Email manzilingiz" aria-label="Email manzil" required><button type="submit" class="btn btn-small">Obuna bo'lish</button></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="brand brand-footer"><span>Coffee<em>Cup</em></span></a><p>Yaxshi qahva, yaxshi suhbat va har kuni yangi boshlanish.</p></div>
+      <nav aria-label="Footer menyu"><a href="menu.html">Menyu</a><a href="about.html">Biz haqimizda</a><a href="contact.html">Kontaktlar</a><a href="cart.html">Savatcha</a></nav>
+      <div class="footer-social"><a href="contact.html">Instagram ↗</a><a href="contact.html">Telegram ↗</a><a href="contact.html">+998 71 200 44 18</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Coffee Cup. Portfolio demo loyihasi.</span><span>Qahva bilan tayyorlangan ☕</span></div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

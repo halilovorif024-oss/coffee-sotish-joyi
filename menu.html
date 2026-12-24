@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menyu — Coffee Cup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="menu">
+  <a class="skip-link" href="#main">Asosiy kontentga o'tish</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 14h21v9a10 10 0 0 1-10 10h-1A10 10 0 0 1 7 23v-9Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M28 16h3a5 5 0 0 1 0 10h-3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 36h27" stroke="currentColor" stroke-width="2"/></svg><span>Coffee<em>Cup</em></span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menyuni ochish/yopish">
+      <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="main-nav" aria-label="Asosiy menyu">
+        <a href="index.html">Bosh sahifa</a><a href="menu.html">Menyu</a><a href="about.html">Biz haqimizda</a><a href="contact.html">Kontaktlar</a>
+        <a href="cart.html" class="cart-nav">Savatcha <span data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="inner-page">
+    <div class="container">
+      <p class="eyebrow">TO'LIQ MENYU / <span id="menuResultCount">0</span> TA MAHSULOT</p>
+      <h1 class="page-title">Har bir ta'm uchun <em>bir finjon</em></h1>
+      <p class="page-lead">Kategoriya tanlang yoki nom bo'yicha qidiring va yoqqan ichimlikni savatchaga qo'shing.</p>
+
+      <div class="menu-toolbar">
+        <div class="menu-filters" id="menuFilters" role="group" aria-label="Kategoriyalar"></div>
+        <label class="search-input"><span aria-hidden="true">⌕</span><input type="search" id="menuSearch" placeholder="Qahva, choy yoki desert qidirish..." aria-label="Menyu bo'yicha qidirish"></label>
+      </div>
+      <div class="menu-grid" id="fullMenuGrid"></div>
+      <div class="empty-box" id="menuEmpty" hidden>Mos mahsulot topilmadi. Boshqa so'z sinab ko'ring.</div>
+
+      <div class="page-cta"><p>Savatchangizni ko'rib chiqishga tayyormisiz?</p><a href="cart.html" class="btn">Savatchaga o'tish →</a></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="brand brand-footer"><span>Coffee<em>Cup</em></span></a><p>Yaxshi qahva, yaxshi suhbat va har kuni yangi boshlanish.</p></div>
+      <nav aria-label="Footer menyu"><a href="index.html">Bosh sahifa</a><a href="menu.html">Menyu</a><a href="about.html">Biz haqimizda</a><a href="contact.html">Kontaktlar</a></nav>
+      <div class="footer-social"><a href="cart.html">Savatcha</a><a href="contact.html">Instagram ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Coffee Cup. Portfolio demo.</span><span>Menyu sahifasi</span></div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
